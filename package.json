@@ -1,0 +1,6 @@
+{
+  "name":"python-studio",
+  "private":true,
+  "type":"module",
+  "scripts":{"start":"node serve.mjs","audit":"node audit.mjs"}
+}
